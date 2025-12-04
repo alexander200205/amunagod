@@ -1,0 +1,17 @@
+C:\Users\MAMAYOVA\source\repos\EL AMUNA S.A.C\CapaLogica\bin\Debug\net8.0\CapaLogica.deps.json
+C:\Users\MAMAYOVA\source\repos\EL AMUNA S.A.C\CapaLogica\bin\Debug\net8.0\CapaLogica.dll
+C:\Users\MAMAYOVA\source\repos\EL AMUNA S.A.C\CapaLogica\bin\Debug\net8.0\CapaLogica.pdb
+C:\Users\MAMAYOVA\source\repos\EL AMUNA S.A.C\CapaLogica\bin\Debug\net8.0\CapaDatos.dll
+C:\Users\MAMAYOVA\source\repos\EL AMUNA S.A.C\CapaLogica\bin\Debug\net8.0\CapaEntidad.dll
+C:\Users\MAMAYOVA\source\repos\EL AMUNA S.A.C\CapaLogica\bin\Debug\net8.0\CapaDatos.pdb
+C:\Users\MAMAYOVA\source\repos\EL AMUNA S.A.C\CapaLogica\bin\Debug\net8.0\CapaEntidad.pdb
+C:\Users\MAMAYOVA\source\repos\EL AMUNA S.A.C\CapaLogica\obj\Debug\net8.0\CapaLogica.csproj.AssemblyReference.cache
+C:\Users\MAMAYOVA\source\repos\EL AMUNA S.A.C\CapaLogica\obj\Debug\net8.0\CapaLogica.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\MAMAYOVA\source\repos\EL AMUNA S.A.C\CapaLogica\obj\Debug\net8.0\CapaLogica.AssemblyInfoInputs.cache
+C:\Users\MAMAYOVA\source\repos\EL AMUNA S.A.C\CapaLogica\obj\Debug\net8.0\CapaLogica.AssemblyInfo.cs
+C:\Users\MAMAYOVA\source\repos\EL AMUNA S.A.C\CapaLogica\obj\Debug\net8.0\CapaLogica.csproj.CoreCompileInputs.cache
+C:\Users\MAMAYOVA\source\repos\EL AMUNA S.A.C\CapaLogica\obj\Debug\net8.0\CapaLogica.csproj.Up2Date
+C:\Users\MAMAYOVA\source\repos\EL AMUNA S.A.C\CapaLogica\obj\Debug\net8.0\CapaLogica.dll
+C:\Users\MAMAYOVA\source\repos\EL AMUNA S.A.C\CapaLogica\obj\Debug\net8.0\refint\CapaLogica.dll
+C:\Users\MAMAYOVA\source\repos\EL AMUNA S.A.C\CapaLogica\obj\Debug\net8.0\CapaLogica.pdb
+C:\Users\MAMAYOVA\source\repos\EL AMUNA S.A.C\CapaLogica\obj\Debug\net8.0\ref\CapaLogica.dll

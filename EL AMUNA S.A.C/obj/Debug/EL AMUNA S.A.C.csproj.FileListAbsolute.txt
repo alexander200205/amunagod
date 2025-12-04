@@ -1,0 +1,9 @@
+C:\Users\MAMAYOVA\source\repos\EL AMUNA S.A.C\EL AMUNA S.A.C\bin\Debug\EL AMUNA S.A.C.exe.config
+C:\Users\MAMAYOVA\source\repos\EL AMUNA S.A.C\EL AMUNA S.A.C\bin\Debug\EL AMUNA S.A.C.exe
+C:\Users\MAMAYOVA\source\repos\EL AMUNA S.A.C\EL AMUNA S.A.C\bin\Debug\EL AMUNA S.A.C.pdb
+C:\Users\MAMAYOVA\source\repos\EL AMUNA S.A.C\EL AMUNA S.A.C\obj\Debug\EL AMUNA S.A.C.csproj.AssemblyReference.cache
+C:\Users\MAMAYOVA\source\repos\EL AMUNA S.A.C\EL AMUNA S.A.C\obj\Debug\EL_AMUNA_S.A.C.Properties.Resources.resources
+C:\Users\MAMAYOVA\source\repos\EL AMUNA S.A.C\EL AMUNA S.A.C\obj\Debug\EL AMUNA S.A.C.csproj.GenerateResource.cache
+C:\Users\MAMAYOVA\source\repos\EL AMUNA S.A.C\EL AMUNA S.A.C\obj\Debug\EL AMUNA S.A.C.csproj.CoreCompileInputs.cache
+C:\Users\MAMAYOVA\source\repos\EL AMUNA S.A.C\EL AMUNA S.A.C\obj\Debug\EL AMUNA S.A.C.exe
+C:\Users\MAMAYOVA\source\repos\EL AMUNA S.A.C\EL AMUNA S.A.C\obj\Debug\EL AMUNA S.A.C.pdb
